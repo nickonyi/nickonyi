@@ -1,4 +1,4 @@
-# Hi, I'm Nickleyde 👋
+# Hi, I'm Nick 👋
 
 ### Systems & Software Engineer
 
